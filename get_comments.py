@@ -13,7 +13,7 @@ just_these_ones = []
 outpath = f"{my_dir}/comments.txt"
 # os.makedirs(outpath, exist_ok=True)
 
-not_these_ones = ["Group   comments", "Group example", "Group  5 comments", "Group   points", "Group example", "Group  5 points"]
+not_these_ones = ["Group   comments", "Group example", "Group   points", "Group example"]
 
 def use_this_column(column_header):
     if just_these_ones:
